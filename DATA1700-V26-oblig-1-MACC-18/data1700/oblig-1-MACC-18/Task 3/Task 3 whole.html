@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+<script>
+    const METERS_TO_YARDS = 1.0936132983;
+
+   const convertMeters = (m) => {
+     let y = m * METERS_TO_YARDS;
+     console.log(y);
+
+     if (y > 300)
+       console.log("That is a really long golf drive");
+   };
+
+convertMeters(200);
+convertMeters(275);
+
+
+</script>
+
+</body>
+</html>
